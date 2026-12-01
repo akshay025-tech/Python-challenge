@@ -1,7 +1,5 @@
 # Python-challenge
-# 🐍 Python + DSA — 100 Days Challenge
-
-Welcome to my 100 Days Python + DSA  🚀
+# 🐍 Python + DSA 
 
 This repository contains my daily coding practice as I learn **Python from fundamentals to advanced concepts**, followed by **Data Structures & Algorithms**, problem-solving, and coding interview preparation.
 
