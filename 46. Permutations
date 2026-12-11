@@ -1,0 +1,13 @@
+class Solution:
+    def permute(self, nums: list[int]) -> list[list[int]]:
+        if len(nums)==1:
+            return [nums[:]]
+        res=[]
+        for _ in range(len(nums)):
+            n=nums.pop(0)
+            permutation=self.permute(nums)
+            for p in permutation:
+                p.append(n)
+            res.extend(permutation)
+            nums.append(n)
+        return res            
